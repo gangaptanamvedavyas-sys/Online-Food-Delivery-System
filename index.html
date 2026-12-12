@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Delivery System</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f5f5f5;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #b22222;
+            color: white;
+            padding: 25px;
+        }
+
+        button {
+            background: #b22222;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 20px;
+        }
+
+        button:hover {
+            background: darkred;
+        }
+
+        .gallery {
+            width: 85%;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        #restaurantList {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .restaurant {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .restaurant h2 {
+            color: #b22222;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Online Food Delivery System</h1>
+        <p>Discover Delicious Food Near You!</p>
+    </header>
+
+    <div class="gallery">
+        <img src="restaurants.png"
+             alt="Five restaurant photos">
+    </div>
+
+    <button id="loadBtn">Load Restaurants</button>
+
+    <div id="restaurantList"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
